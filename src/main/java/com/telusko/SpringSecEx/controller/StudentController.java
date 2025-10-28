@@ -16,7 +16,8 @@ public class StudentController {
 
     private List<Student> students=new ArrayList<>(List.of(
             new Student(1,"navin",60),
-            new Student(2,"kiran",65)
+            new Student(2,"kiran",65),
+            new Student(3,"venky",95)
     ));
 
 
